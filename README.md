@@ -159,7 +159,7 @@ the FP8 PLE table (keep ~28 GiB free).
 
 | Setting | Default |
 | --- | ---: |
-| `MAX_MODEL_LEN` | 1048576 (1M) |
+| `MAX_MODEL_LEN` | 262144 (256K) |
 | `MAX_NUM_SEQS` | 4 |
 | `MAX_BATCHED_TOKENS` | 4096 |
 | `GPU_UTIL` | 0.94 |
