@@ -1,0 +1,12 @@
+# Downloaded model checkpoints (Qwen4 target + DFlash2 draft)
+/models/
+
+# Fetched SM75 fork, local route profile, launcher logs, and Docker wrapper
+/.runtime/
+
+# Hugging Face download cache (run.sh HF_HOME default)
+/.cache/
+
+# Python bytecode from local patch/tooling runs
+__pycache__/
+*.py[cod]

@@ -1,0 +1,12 @@
+ARG BASE_IMAGE=ghcr.io/weicj/vllm-2080ti-definitive:v0.3.5-post8
+FROM ${BASE_IMAGE}
+
+LABEL org.opencontainers.image.title="Qwen4 AWQ RTX 8000 SM75 runtime" \
+      org.opencontainers.image.description="SM75 vLLM fork with Qwen4 AutoAWQ + TP1 DFlash2 gate enabled" \
+      io.github.weicj.vllm.sm75-variant="qwen4-awq-tp1-dflash2"
+
+USER root
+
+COPY patches/enable_qwen4_awq_tp1_dflash2.py /tmp/enable_qwen4_awq_tp1_dflash2.py
+RUN python3 /tmp/enable_qwen4_awq_tp1_dflash2.py \
+    && rm -f /tmp/enable_qwen4_awq_tp1_dflash2.py

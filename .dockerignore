@@ -1,0 +1,5 @@
+*
+!docker/
+!docker/Dockerfile.rtx8000
+!patches/
+!patches/enable_qwen4_awq_tp1_dflash2.py
